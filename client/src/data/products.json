@@ -1,0 +1,90 @@
+[
+  {
+    "id": "001",
+    "slug": "linen-tailored-blazer",
+    "name": "Linen Tailored Blazer",
+    "category": "Blazers",
+    "price": 248,
+    "description": "A streamlined linen blazer with soft shoulders and a modern silhouette.",
+    "details": "Lightweight and breathable, this blazer is designed for elevated layering and all-day comfort.",
+    "image": "https://images.unsplash.com/photo-1520975914648-9d7d24777f54?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1520975866047-b32d7015b7f4?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "002",
+    "slug": "silk-bias-midi-dress",
+    "name": "Silk Bias Midi Dress",
+    "category": "Dresses",
+    "price": 198,
+    "description": "A luxe bias-cut midi dress in a soft blush tone with fluid movement.",
+    "details": "The draped silhouette and subtle sheen give this piece a refined evening-worthy look.",
+    "image": "https://images.unsplash.com/photo-1533044963567-1a0a9345312f?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "003",
+    "slug": "leather-sculpted-tote",
+    "name": "Leather Sculpted Tote",
+    "category": "Bags",
+    "price": 320,
+    "description": "A minimalist leather tote with structured shape and subtle metallic hardware.",
+    "details": "Designed to carry every day essentials with ease and timeless elegance.",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "004",
+    "slug": "cashmere-crewneck-sweater",
+    "name": "Cashmere Crewneck Sweater",
+    "category": "Knitwear",
+    "price": 165,
+    "description": "A luxe cashmere sweater with a relaxed fit and polished finish.",
+    "details": "Soft, breathable, and perfect for layering under jackets or wearing alone.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "005",
+    "slug": "high-rise-straight-jeans",
+    "name": "High-Rise Straight Jeans",
+    "category": "Denim",
+    "price": 125,
+    "description": "A modern high-rise jean in a crisp black wash with polished tailoring.",
+    "details": "The straight leg and structured fit make this a versatile wardrobe essential.",
+    "image": "https://images.unsplash.com/photo-1520975914648-9d7d24777f54?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "006",
+    "slug": "ribbed-knit-slip-skirt",
+    "name": "Ribbed Knit Slip Skirt",
+    "category": "Skirts",
+    "price": 98,
+    "description": "A tonal ribbed skirt with soft drape and fluid movement.",
+    "details": "Pair with a crisp shirt or cozy knit for modern contrasts.",
+    "image": "https://images.unsplash.com/photo-1495121605193-b116b5b9c5d5?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "007",
+    "slug": "minimalist-runner-sneakers",
+    "name": "Minimalist Runner Sneakers",
+    "category": "Shoes",
+    "price": 158,
+    "description": "A premium leather sneaker with clean lines and understated luxury.",
+    "details": "Lightweight cushioning and refined detailing make this pair polished yet easy.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "008",
+    "slug": "satin-longline-trench",
+    "name": "Satin Longline Trench",
+    "category": "Outerwear",
+    "price": 275,
+    "description": "A luxe satin trench coat styled with a dramatic longline cut.",
+    "details": "Fluid movement and refined tailoring elevate every look.",
+    "image": "https://images.unsplash.com/photo-1520975914648-9d7d24777f54?auto=format&fit=crop&w=900&q=80",
+    "secondaryImage": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80"
+  }
+]
